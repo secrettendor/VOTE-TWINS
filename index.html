@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>VOTE FOR MUHLACH TWINS</title>
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Arial; background:#f6e3c8; text-align:center; }
+  h3 { margin:10px 0; font-weight:bold; color:#333; }
+  .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; padding:10px; }
+  iframe { width:100%; height:360px; border-radius:14px; border:1px solid #e0caa5; background:#fff; }
+  .button { display:inline-block; margin:10px; padding:12px 20px; background:#222; color:#fff; border-radius:10px; text-decoration:none; font-weight:bold; }
+  .status { font-weight:bold; margin-top:10px; }
+</style>
+</head>
+<body>
+<h3>VOTE FOR MUHLACH TWINS</h3>
+
+<!-- Status check -->
+<p class="status" id="tm-status">Checking Tampermonkey...</p>
+<a href="./muhlach.user.js" class="button">INSTALL USERSCRIPT</a>
+
+<div class="grid">
+  <iframe src="https://vote-kappa-seven.vercel.app/" loading="lazy"></iframe>
+  <iframe src="https://vote-kappa-seven.vercel.app/" loading="lazy"></iframe>
+  <iframe src="https://vote-kappa-seven.vercel.app/" loading="lazy"></iframe>
+  <iframe src="https://vote-kappa-seven.vercel.app/" loading="lazy"></iframe>
+  <iframe src="https://vote-kappa-seven.vercel.app/" loading="lazy"></iframe>
+  <iframe src="https://vote-kappa-seven.vercel.app/" loading="lazy"></iframe>
+  <iframe src="https://vote-kappa-seven.vercel.app/" loading="lazy"></iframe>
+  <iframe src="https://vote-kappa-seven.vercel.app/" loading="lazy"></iframe>
+  <iframe src="https://vote-kappa-seven.vercel.app/" loading="lazy"></iframe>
+  <iframe src="https://vote-kappa-seven.vercel.app/" loading="lazy"></iframe>
+</div>
+
+<script>
+const statusEl = document.getElementById('tm-status');
+if(typeof window.GM_info !== 'undefined'){
+  statusEl.textContent = "✅ Tampermonkey is installed! You can now install the script.";
+  statusEl.style.color = "green";
+}else{
+  statusEl.textContent = "⚠ Tampermonkey is NOT installed. Please install it first.";
+  statusEl.style.color = "red";
+}
+</script>
+</body>
+</html>
